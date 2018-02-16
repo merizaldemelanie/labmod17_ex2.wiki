@@ -13,15 +13,11 @@
 ![](https://github.com/merizaldemelanie/labmod17_ex2/blob/master/img/tutorial/3-edges.png)
 
 
-4- Seleziono la faccia superiore e creo un "inset" interno.
+4- Creo un "inset" interno della faccia superiore.
 ![](https://github.com/merizaldemelanie/labmod17_ex2/blob/master/img/tutorial/4-inset.png)
 
 
 5- Seleziono i 4 spigoli che si sono creati e uso il comando "extrude".
-![](https://github.com/merizaldemelanie/labmod17_ex2/blob/master/img/tutorial/5-extrude.png)
-
-
-6- Seleziono nuovamente gli spigoli interni e riutilizzo il comando "Extrude".
 ![](https://github.com/merizaldemelanie/labmod17_ex2/blob/master/img/tutorial/6-extrude%20edges.png)
 
 
@@ -51,5 +47,5 @@
 ![](https://github.com/merizaldemelanie/labmod17_ex2/blob/master/img/tutorial/15-extrude.png)
 
 
-7- Unisco con "attach" le due parti e aggiungo il turbosmooth.
+7- Unisco i due pezzi con "attach" e aggiungo il turbosmooth.
 ![](https://github.com/merizaldemelanie/labmod17_ex2/blob/master/img/tutorial/16-vite%20con%20turbosmooth.png)
